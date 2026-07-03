@@ -60,7 +60,7 @@ Follow these steps to set up a functional development environment:
 2. Setup commit signing:
   2a. [Create a PGP key pair](https://docs.github.com/en/authentication/managing-commit-signature-verification/generating-a-new-gpg-key)
   2b. [Add the public key to Github](https://docs.github.com/en/authentication/managing-commit-signature-verification/adding-a-gpg-key-to-your-github-account).
-  2c. [Enabled commit signing](https://docs.github.com/en/authentication/managing-commit-signature-verification/signing-commits)
+  2c. [Enable commit signing](https://docs.github.com/en/authentication/managing-commit-signature-verification/signing-commits)
   2d. [Troubleshoot any issues](https://gist.github.com/paolocarrasco/18ca8fe6e63490ae1be23e84a7039374)
 3. Run `make setup` to initialize your dev environment. See `Makefile` for details.
 
